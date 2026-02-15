@@ -1,0 +1,60 @@
+.injury-banner {
+  display: flex;
+  align-items: center;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  overflow: hidden;
+  gap: 0;
+}
+
+.injury-label {
+  padding: 10px 14px;
+  background: rgba(244, 67, 54, 0.15);
+  color: #f44336;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  border-right: 1px solid #2a2a2a;
+}
+
+.injury-scroll {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.injury-scroll::-webkit-scrollbar { display: none; }
+
+.injury-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 16px;
+  font-size: 0.82rem;
+  border-right: 1px solid #222;
+  white-space: nowrap;
+}
+
+.injury-status {
+  font-weight: 700;
+  font-size: 0.72rem;
+}
+
+.injury-name {
+  font-weight: 600;
+  color: #ddd;
+}
+
+.injury-team {
+  color: #666;
+  font-size: 0.78rem;
+}
+
+.injury-type {
+  color: #555;
+  font-size: 0.75rem;
+}

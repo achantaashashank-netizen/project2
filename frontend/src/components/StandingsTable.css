@@ -1,0 +1,128 @@
+.standings-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  border: 1px solid #2a2a2a;
+  overflow: hidden;
+}
+
+.standings-tabs {
+  display: flex;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 14px;
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.2s;
+  border-bottom: 2px solid transparent;
+}
+
+.tab-btn:hover {
+  color: #f0f0f0;
+  background: rgba(255,255,255,0.03);
+}
+
+.tab-btn.active {
+  color: #c9a84c;
+  border-bottom-color: #c9a84c;
+  background: rgba(201, 168, 76, 0.05);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.standings-table th {
+  padding: 10px 12px;
+  text-align: left;
+  color: #666;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #2a2a2a;
+  white-space: nowrap;
+}
+
+.standings-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #1e1e1e;
+  white-space: nowrap;
+}
+
+.standings-table tr:last-child td {
+  border-bottom: none;
+}
+
+.standings-table tr:hover td {
+  background: rgba(255,255,255,0.03);
+}
+
+.standings-table tr.playoff {
+  border-left: 3px solid #4caf50;
+}
+
+.standings-table tr.playin {
+  border-left: 3px solid #ff9800;
+}
+
+.rank {
+  color: #666;
+  font-weight: 700;
+  width: 32px;
+}
+
+.team-name {
+  min-width: 180px;
+}
+
+.abbrev {
+  font-weight: 700;
+  color: #c9a84c;
+  margin-right: 8px;
+}
+
+.fullname {
+  color: #ccc;
+}
+
+.wins {
+  color: #4caf50;
+  font-weight: 600;
+}
+
+.losses {
+  color: #f44336;
+  font-weight: 600;
+}
+
+.pct {
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+.w-streak { color: #4caf50; font-weight: 600; }
+.l-streak { color: #f44336; font-weight: 600; }
+
+.standings-legend {
+  display: flex;
+  gap: 24px;
+  padding: 10px 16px;
+  font-size: 0.75rem;
+  color: #555;
+  border-top: 1px solid #1e1e1e;
+}
+
+.legend-playoff { color: #4caf50; }
+.legend-playin { color: #ff9800; }

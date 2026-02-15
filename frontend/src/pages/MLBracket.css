@@ -1,0 +1,55 @@
+/* ML Bracket page — extends Bracket.css with ML-specific overrides */
+@import './Bracket.css';
+
+.ml-bracket-page .bracket-page-header h1 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ml-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #6c3fc5, #0ea5e9);
+  color: white;
+  font-size: 0.5em;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 4px;
+  vertical-align: middle;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.ml-btn {
+  background: linear-gradient(135deg, #6c3fc5, #0ea5e9) !important;
+  border-color: transparent !important;
+}
+
+.ml-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #5a31a8, #0284c7) !important;
+  transform: translateY(-1px);
+}
+
+.ml-model-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 10px 0;
+  margin-bottom: 16px;
+  font-size: 0.82em;
+  color: var(--text-secondary, #9ca3af);
+  border-bottom: 1px solid var(--border, #1f2937);
+}
+
+.ml-model-info span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ml-model-info span::before {
+  content: '•';
+  color: #6c3fc5;
+  font-weight: bold;
+}

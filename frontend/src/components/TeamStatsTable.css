@@ -1,0 +1,117 @@
+.stats-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  border: 1px solid #2a2a2a;
+  overflow: hidden;
+}
+
+.stats-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.stats-header h3 {
+  font-size: 1rem;
+  color: #f0f0f0;
+}
+
+.stats-subtitle {
+  font-size: 0.75rem;
+  color: #555;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.stats-table th {
+  padding: 10px 12px;
+  text-align: left;
+  color: #555;
+  font-weight: 600;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #2a2a2a;
+  white-space: nowrap;
+}
+
+.stats-table th.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.15s;
+}
+
+.stats-table th.sortable:hover {
+  color: #c9a84c;
+}
+
+.stats-table th.sorted {
+  color: #c9a84c;
+}
+
+.stats-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #1a1a1a;
+  white-space: nowrap;
+}
+
+.stats-table tr:last-child td { border-bottom: none; }
+
+.stats-table tr:hover td {
+  background: rgba(255,255,255,0.025);
+}
+
+.team-cell {
+  min-width: 160px;
+}
+
+.abbrev {
+  font-weight: 700;
+  color: #c9a84c;
+  margin-right: 8px;
+}
+
+.teamfull {
+  color: #aaa;
+  font-size: 0.82rem;
+}
+
+.conf-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.conf-badge.conf-east {
+  background: rgba(33, 150, 243, 0.2);
+  color: #64b5f6;
+}
+
+.conf-badge.conf-west {
+  background: rgba(244, 67, 54, 0.2);
+  color: #ef9a9a;
+}
+
+.num { text-align: right; }
+.bold { font-weight: 600; }
+
+.pm.pos { color: #4caf50; }
+.pm.neg { color: #f44336; }
+
+.form {
+  font-family: monospace;
+  font-size: 0.78rem;
+  color: #888;
+  letter-spacing: 1px;
+}

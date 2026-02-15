@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+backend/venv/
+backend/.venv/
+
+# Environment variables — NEVER commit these
+backend/.env
+frontend/.env
+
+# ML model & data files (large, regenerated on first run)
+backend/app/ml/data/
+
+# Node modules
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

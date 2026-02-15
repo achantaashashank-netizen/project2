@@ -1,0 +1,120 @@
+.champion-card {
+  background: linear-gradient(135deg, #1a1600 0%, #1a1a1a 60%);
+  border: 2px solid #c9a84c;
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 0 40px rgba(201, 168, 76, 0.15);
+}
+
+.champion-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.trophy {
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.champion-info {
+  flex: 1;
+}
+
+.champion-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #c9a84c;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.champion-name {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.champion-meta {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 6px;
+}
+
+.champion-abbrev {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: rgba(201, 168, 76, 0.2);
+  letter-spacing: -2px;
+  flex-shrink: 0;
+}
+
+.champion-reasoning {
+  color: #bbb;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  border-top: 1px solid #2a2a1a;
+  border-bottom: 1px solid #2a2a1a;
+  padding: 16px 0;
+}
+
+.champion-factors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .champion-factors {
+    grid-template-columns: 1fr;
+  }
+}
+
+.factors-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.factors-title {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.factors-title.green { color: #4caf50; }
+.factors-title.red { color: #f44336; }
+
+.factors-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.factor-item {
+  font-size: 0.85rem;
+  color: #ccc;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.4;
+}
+
+.factor-item::before {
+  content: '●';
+  font-size: 0.5rem;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.factor-item.green-dot::before { color: #4caf50; }
+.factor-item.red-dot::before { color: #f44336; }
